@@ -156,7 +156,7 @@ export function FinalLetterStage({ formState, onCelebrationBurst }: FinalLetterS
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.35 }}
-              className="space-y-4 text-sm sm:text-[15.5px] leading-relaxed text-[#e6e1d6]"
+              className="space-y-4 text-sm sm:text-[15.5px] leading-relaxed text-[#f5f1e6]"
             >
               {paragraphRanges.map(({ idx, text, start, end }) => {
                 if (typedChars <= start) return null;

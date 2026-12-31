@@ -37,20 +37,17 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* Compositor-promoted translucent midnight-gold glass surface */
+/* High-legibility midnight-gold glass surface (blocks busy background text cleanly even without blur) */
 .stage-card-surface {
-  transform: translate3d(0, 0, 0);
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
-  will-change: transform, opacity;
   background: linear-gradient(
-    155deg,
-    rgba(12, 18, 42, 0.58) 0%,
-    rgba(18, 22, 48, 0.56) 55%,
-    rgba(28, 17, 40, 0.62) 100%
+    158deg,
+    rgba(9, 14, 34, 0.88) 0%,
+    rgba(13, 18, 42, 0.86) 54%,
+    rgba(22, 13, 34, 0.9) 100%
   );
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(18px) saturate(1.15);
+  -webkit-backdrop-filter: blur(18px) saturate(1.15);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
 }
 
 /* Festive champagne-gold to rose-gold range slider */

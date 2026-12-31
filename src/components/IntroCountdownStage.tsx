@@ -57,7 +57,7 @@ export function IntroCountdownStage({ onNext }: IntroCountdownStageProps) {
       />
       <KineticParagraph
         text="Di bawah langit kembang api malam pergantian tahun, mari kita tutup 2026 dengan syukur dan buka lembaran 2027 dengan cinta yang makin dewasa."
-        className="mx-auto mt-3 max-w-md text-sm sm:text-[15px] leading-relaxed text-[#d7d3e3]"
+        className="mx-auto mt-3 max-w-md text-sm sm:text-[15px] leading-relaxed text-[#f0ece2]"
       />
 
       <div

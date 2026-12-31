@@ -127,7 +127,7 @@ export function NovelStage({ onComplete }: NovelStageProps) {
               <h2 className="font-display mb-2 text-lg sm:text-xl font-bold text-[#f29cb8]">
                 {chapter.title}
               </h2>
-              <div className="space-y-2.5 text-sm sm:text-[15px] leading-relaxed text-[#e6e1d6]">
+              <div className="space-y-2.5 text-sm sm:text-[15px] leading-relaxed text-[#f5f1e6]">
                 {chapter.paragraphs.map((p, i) => {
                   if (typedChars <= p.start) return null;
                   const count = Math.min(p.text.length, typedChars - p.start);
