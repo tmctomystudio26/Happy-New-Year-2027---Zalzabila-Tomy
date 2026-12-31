@@ -1,0 +1,24 @@
+{
+  "name": "Happy New Year 2027 · Zalzabila & Tomy",
+  "short_name": "New Year 2027",
+  "description": "Selamat Tahun Baru 2027 untuk Zalzabila Tahir — kisah cinta menutup 2026, kembang api romantis, 5 mini-game tahun baru, dan surat cinta menuju 2027.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "portrait",
+  "background_color": "#0d132d",
+  "theme_color": "#0d132d",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/tmctomystudio26/Source/refs/heads/main/1001520138-picsay.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/tmctomystudio26/Source/refs/heads/main/1001520138-picsay.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
